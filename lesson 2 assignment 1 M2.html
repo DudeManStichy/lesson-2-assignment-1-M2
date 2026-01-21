@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes Anim {
+            0% {background-color: lightskyblue;}
+            25% {background-color: lightgreen;}
+            50% {background-color: rgb(196, 160, 0);}
+            75% {background-color: rgb(255, 0, 0);}
+            100% {background-color: lightskyblue;}
+        }
+        div {
+            align-content: center;
+            height : 200px;
+            background-color : lightskyblue;
+            animation-name: Anim;
+            animation-duration: 10s;
+        }
+        * {
+            font-weight: 900;
+            font-size: larger;
+        }
+
+        #grad {
+            align-content: center;
+            height: 200px;
+            background: linear-gradient(to right, red, yellow, green, blue, indigo, violet);
+        }
+        body {
+            background-image: url(Snow.jpg);
+            background-repeat: no-repeat;
+            background-position: bottom center;
+            background-attachment: fixed;
+            background-size: 400px;
+        }
+    </style>
+</head>
+<body style="background-color: black;">
+    <h1 style="color: white;" align="center" id="grad">Gradient</h1>
+    <hr>
+    <div align="center" style="color: white;">Animation</div>
+    <hr>
+    <br>
+    <br>
+    <br>
+    <br>
+    <p align="center" style="color: rgb(32, 31, 31);">Background IMG</p>
+
+</body>
+</html>
